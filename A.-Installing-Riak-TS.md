@@ -10,4 +10,9 @@ The following instructions will help you get up and running on Mac OS X:
 Once Riak TS has started you can further test that it is up and running using the following commands:
 
 ``` > bin/riak ping```
+Riak should respond with:
 ``` > pong```
+
+``` > bin/riak-admin test```
+Riak should respond with:
+``` > Successfully completed 1 read/write cycle to 'riak@127.0.0.1'```
