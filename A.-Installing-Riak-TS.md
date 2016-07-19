@@ -3,4 +3,6 @@ Installing a single node of Riak TS locally for learning or development is a rel
 The following instructions will help you get up and running on Mac OS X:
 
 1. Download and expand the tar.gz file to your local directory;
-1. 
+1. Increase the open files limit (ulimit) if needed for your machine
+
+1. rere
