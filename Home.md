@@ -1,2 +1,5 @@
 **Riak TS** (http://docs.basho.com/riak/ts) is a distributed NoSQL database optimized for time series use cases. Although based on Riak KV (http://docs.basho.com/riak/kv) the way that you model and interact with your data is very different. This wiki will walk through the basics of Riak TS data modeling and then move on to providing practical guidance on how to model for a variety of common use cases.
 
+> 1. Data Modeling Basics
+> 2. Why Keys Matter
+> 3. 
