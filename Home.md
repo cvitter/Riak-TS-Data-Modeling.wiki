@@ -3,5 +3,5 @@
 If you are new to Riak TS I would suggest reading each of the following sections in order as the concepts build on each other to give you both a theoretical and practical understanding of best practices around data modeling:
 
 1. [**Data Modeling Basics**](https://github.com/cvitter/Riak-TS-Data-Modeling/wiki/1.-Data-Modeling-Basics)
-1. How Partition Keys Work
+1. **How Partition Keys Work**
 1.  
