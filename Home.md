@@ -6,4 +6,5 @@ If you are new to Riak TS I would suggest reading each of the following sections
 
 1. [**Data Modeling Basics**](https://github.com/cvitter/Riak-TS-Data-Modeling/wiki/1.-Data-Modeling-Basics)
 1. **How Partition Keys Work**
-1.  
+1. **Selecting the Right Key**
+1. 
